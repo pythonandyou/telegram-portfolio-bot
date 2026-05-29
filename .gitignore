@@ -1,0 +1,22 @@
+# Environment secrets
+.env
+
+# User data (contains chat history)
+data.json
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

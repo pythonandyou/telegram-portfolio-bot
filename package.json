@@ -1,0 +1,22 @@
+{
+  "name": "telegram-portfolio-bot",
+  "version": "1.0.0",
+  "description": "A feature-rich Telegram bot demonstrating Node.js and API integration skills",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "nodejs",
+    "api"
+  ],
+  "author": "pythonandyou",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
